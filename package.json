@@ -1,0 +1,26 @@
+{
+  "name": "du-an-12-attendance-qr",
+  "version": "1.0.0",
+  "private": true,
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "dev:local": "node .\\scripts\\dev-local.js",
+    "start": "vercel dev",
+    "deploy": "vercel --prod",
+    "test:health": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"try { (Invoke-RestMethod -Uri 'http://127.0.0.1:3000/api/health' -Method Get) | ConvertTo-Json -Compress } catch { Write-Output $_.Exception.Message; exit 1 }\"",
+    "test:local": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\smoke-local.ps1"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.6.1",
+    "express-async-errors": "^3.1.1",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "vercel": "^48.2.8"
+  }
+}

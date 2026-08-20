@@ -1,0 +1,56 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Install Dependencies",
+      "type": "shell",
+      "command": "npm.cmd",
+      "args": ["install"],
+      "group": "build"
+    },
+    {
+      "label": "Run Vercel Dev",
+      "type": "shell",
+      "command": "npm.cmd",
+      "args": ["run", "dev:local"],
+      "isBackground": true,
+      "group": "build"
+    },
+    {
+      "label": "Smoke Test API Health",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-Command",
+        "try { (Invoke-RestMethod -Uri 'http://127.0.0.1:3000/api/health' -Method Get) | ConvertTo-Json -Compress } catch { Write-Output $_.Exception.Message; exit 1 }"
+      ],
+      "group": "test"
+    },
+    {
+      "label": "Auth Login Cookie Flow Smoke Test",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-Command",
+        "$s=New-Object Microsoft.PowerShell.Commands.WebRequestSession; $body = @{ username=''admin''; password=''check123'' } | ConvertTo-Json; $login = Invoke-RestMethod -Uri 'http://127.0.0.1:3000/api/auth/login' -Method Post -ContentType 'application/json' -Body $body -WebSession $s; $me = Invoke-RestMethod -Uri 'http://127.0.0.1:3000/api/auth/me' -Method Get -WebSession $s; @{login=$login; me=$me} | ConvertTo-Json -Compress"
+      ],
+      "group": "test"
+    },
+    {
+      "label": "Run Full Local Smoke Test",
+      "type": "shell",
+      "command": "npm.cmd",
+      "args": ["run", "test:local"],
+      "group": "test"
+    },
+    {
+      "label": "Deploy Vercel Production",
+      "type": "shell",
+      "command": "npm.cmd",
+      "args": ["run", "deploy"],
+      "group": "build"
+    }
+  ]
+}

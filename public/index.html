@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Du an 12 - QR diem danh su kien</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div class="card hero-copy">
+          <div class="brand"><span class="brand-dot"></span> Du an 12</div>
+          <h1>Ứng dụng web điểm danh sinh viên bằng QR cho sự kiện.</h1>
+          <p>
+            Ban tổ chức tạo sự kiện, sinh viên quét QR sự kiện để sinh QR cá nhân 30 giây,
+            ban tổ chức quét QR đó để xác nhận tham gia và xuất Excel thống kê.
+          </p>
+          <div class="chips">
+            <span class="chip">Frontend HTML/CSS/JS</span>
+            <span class="chip">Vercel</span>
+            <span class="chip">Node API + Supabase Postgres</span>
+            <span class="chip">QR 30 giây, một lần quét</span>
+          </div>
+          <div class="section grid-3">
+            <div class="mini-stat"><strong>Admin</strong><span class="muted">Quản lý tài khoản ban tổ chức</span></div>
+            <div class="mini-stat"><strong>Sinh viên</strong><span class="muted">Quét QR sự kiện, sinh QR cá nhân</span></div>
+            <div class="mini-stat"><strong>Ban tổ chức</strong><span class="muted">Quét QR sinh viên và xuất Excel</span></div>
+          </div>
+        </div>
+
+        <aside class="card card-pad">
+          <h2>Đi vào vai trò</h2>
+          <div class="panel-stack">
+            <a class="button" href="/admin">Vào trang quản trị</a>
+            <a class="button secondary" href="/student">Trang sinh viên</a>
+            <a class="button secondary" href="/organizer">Trang ban tổ chức</a>
+          </div>
+          <hr />
+          <p class="muted">Tài khoản admin mặc định: admin / check123</p>
+          <p class="footer-note">Sau khi cấu hình Supabase và biến môi trường, chạy Vercel local để test hoặc deploy production trên Vercel.</p>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>

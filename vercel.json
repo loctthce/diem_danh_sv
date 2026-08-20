@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "functions": {
+    "api/index.js": {
+      "runtime": "nodejs20.x"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/",
+      "destination": "/public/index.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/public/admin.html"
+    },
+    {
+      "source": "/admin/(.*)",
+      "destination": "/public/admin.html"
+    },
+    {
+      "source": "/student",
+      "destination": "/public/student.html"
+    },
+    {
+      "source": "/student/(.*)",
+      "destination": "/public/student.html"
+    },
+    {
+      "source": "/organizer",
+      "destination": "/public/organizer.html"
+    },
+    {
+      "source": "/organizer/(.*)",
+      "destination": "/public/organizer.html"
+    },
+    {
+      "source": "/styles.css",
+      "destination": "/public/styles.css"
+    },
+    {
+      "source": "/runtime-config.js",
+      "destination": "/public/runtime-config.js"
+    },
+    {
+      "source": "/shared.js",
+      "destination": "/public/shared.js"
+    },
+    {
+      "source": "/admin.js",
+      "destination": "/public/admin.js"
+    },
+    {
+      "source": "/student.js",
+      "destination": "/public/student.js"
+    },
+    {
+      "source": "/organizer.js",
+      "destination": "/public/organizer.js"
+    }
+  ]
+}
