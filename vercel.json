@@ -7,55 +7,55 @@
     },
     {
       "source": "/",
-      "destination": "/public/index.html"
+      "destination": "/index.html"
     },
     {
       "source": "/admin",
-      "destination": "/public/admin.html"
+      "destination": "/admin.html"
     },
     {
       "source": "/admin/(.*)",
-      "destination": "/public/admin.html"
+      "destination": "/admin.html"
     },
     {
       "source": "/student",
-      "destination": "/public/student.html"
+      "destination": "/student.html"
     },
     {
       "source": "/student/(.*)",
-      "destination": "/public/student.html"
+      "destination": "/student.html"
     },
     {
       "source": "/organizer",
-      "destination": "/public/organizer.html"
+      "destination": "/organizer.html"
     },
     {
       "source": "/organizer/(.*)",
-      "destination": "/public/organizer.html"
+      "destination": "/organizer.html"
     },
     {
       "source": "/styles.css",
-      "destination": "/public/styles.css"
+      "destination": "/styles.css"
     },
     {
       "source": "/runtime-config.js",
-      "destination": "/public/runtime-config.js"
+      "destination": "/runtime-config.js"
     },
     {
       "source": "/shared.js",
-      "destination": "/public/shared.js"
+      "destination": "/shared.js"
     },
     {
       "source": "/admin.js",
-      "destination": "/public/admin.js"
+      "destination": "/admin.js"
     },
     {
       "source": "/student.js",
-      "destination": "/public/student.js"
+      "destination": "/student.js"
     },
     {
       "source": "/organizer.js",
-      "destination": "/public/organizer.js"
+      "destination": "/organizer.js"
     }
   ]
 }
